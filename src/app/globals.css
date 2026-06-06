@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sage: #7a9e87;
+  --sage-dark: #5c7a67;
+  --sage-light: #e8f0ea;
+  --navy: #2d3e50;
+  --gray-soft: #f5f6f5;
+}
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #f5f6f5;
+  color: #2d3e50;
+}
